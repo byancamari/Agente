@@ -1,8 +1,8 @@
-# Agente Text2SQL para E-Commerce 🛍️
+# Agente Text2SQL para E-Commerce 
 
 Um agente inteligente que traduz perguntas em linguagem natural para análises de dados reais usando SQL, PydanticAI e Gemini 2.5 Flash. Perfeito para análises de vendas, clientes, produtos e logística sem escrever uma linha de SQL.
 
-## 🚀 Setup Rápido
+##  Setup Rápido
 
 ### Pré-requisitos
 - Python 3.10+
